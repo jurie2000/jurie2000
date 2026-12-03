@@ -1,11 +1,11 @@
-# Hi, ich bin [Dein Name] 👋
+# Hi, ich bin Justin Riedel 👋
 
 **Softwareentwickler mit Fokus auf Digital Health, Telematikinfrastruktur (TI) & KI-Integration**  
 Ich entwickle praxisnahe Softwarelösungen, die komplexe technische Standards wie die deutsche Telematikinfrastruktur (inkl. TI 2.0) verständlich, visualisierbar und für moderne AI Agents nutzbar machen.
 
 [![GitHub](https://img.shields.io/badge/GitHub-jurie2000-181717?style=for-the-badge&logo=github)](https://github.com/jurie2000)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vernetzen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/DEIN-LINKEDIN)
-[![E-Mail](https://img.shields.io/badge/Kontakt-E--Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deine@email.de)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vernetzen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/contact-riedel)
+[![E-Mail](https://img.shields.io/badge/Kontakt-E--Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](contact.jriedel@gmail.de)
 
 ---
 
@@ -20,8 +20,7 @@ Eine interaktive Web-Applikation zur Modellierung, Validierung und Echtzeit-Simu
   * **Animierte Prozess-Simulationen:** Schrittweise Visualisierung komplexer Abläufe wie **VSDM-Prüfung**, **ZETA-Anmeldung (SMC-B)**, **PoPP-Token-Beantragung (eGK)**, **eRezept**, **KIM** und **ePA**.
 * **Links:** [💻 Zum Repository (`jurie2000/ti-visualizer`)](https://github.com/jurie2000/ti-visualizer)
 
-<!-- WICHTIG: Ziehe deine Video-Datei (video_1.mov / .mp4) im GitHub-Editor per Drag & Drop genau an diese Stelle! -->
-[HIER DEIN VIDEO PER DRAG & DROP IN GITHUB EINFÜGEN]
+https://github.com/user-attachments/assets/91361a7b-ff06-4d15-9ea6-1ec76966ad4a
 
 ---
 
