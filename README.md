@@ -1,7 +1,8 @@
 # Hi, ich bin Justin Riedel 👋
 
-**Softwareentwickler mit Fokus auf Digital Health, Telematikinfrastruktur (TI) & KI-Integration**  
-Ich entwickle praxisnahe Softwarelösungen, die komplexe technische Standards wie die deutsche Telematikinfrastruktur (inkl. TI 2.0) verständlich, visualisierbar und für moderne AI Agents nutzbar machen.
+**Softwareentwickler mit Fokus auf KI-Integration, IT-Sicherheit für KI-Systeme und Digital Health**
+
+Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar machen: von KI-Assistenten auf Basis großer Sprachmodelle (LLMs) bis zur Telematikinfrastruktur (TI), dem digitalen Netz des deutschen Gesundheitswesens.
 
 [![GitHub](https://img.shields.io/badge/GitHub-jurie2000-181717?style=for-the-badge&logo=github)](https://github.com/jurie2000)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vernetzen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/contact-riedel)
@@ -11,31 +12,50 @@ Ich entwickle praxisnahe Softwarelösungen, die komplexe technische Standards wi
 
 ### 🚀 Ausgewählte Projekte
 
-#### 1. TI-Visualizer – Interaktives Simulations- & Architektur-Tool für die Telematikinfrastruktur
-Eine interaktive Web-Applikation zur Modellierung, Validierung und Echtzeit-Simulation von TI-Infrastrukturen – entwickelt für **technische Schulungen, Vertrieb und Architekturplanung**.
+#### 1. mcpcheck – Sicherheitsprüfung für KI-Assistenten
 
-* **Was das Tool besonders macht:**
-  * **Drag & Drop Topologie-Builder:** Aufbau kompletter Infrastrukturen über Zonen hinweg (Praxis, Rechenzentrum, TI-Dienste & TI 2.0) mit Komponenten wie Konnektor, TI-Gateway, Kartenterminals, PVS/KIS und Fachdiensten.
-  * **Live-Plausibilitäts- & Sicherheitsprüfung:** Erkennt unzulässige Verbindungen (z. B. direkte Verbindung zwischen Arbeitsplatz-PC und Kartenterminal) in Echtzeit und prüft Protokolle, Ports sowie TLS-Konfigurationen.
-  * **Animierte Prozess-Simulationen:** Schrittweise Visualisierung komplexer Abläufe wie **VSDM-Prüfung**, **ZETA-Anmeldung (SMC-B)**, **PoPP-Token-Beantragung (eGK)**, **eRezept**, **KIM** und **ePA**.
-* **Links:** [💻 Zum Repository (`jurie2000/ti-visualizer`)](https://github.com/jurie2000/ti-visualizer)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LLM Security](https://img.shields.io/badge/LLM-Security-B91C1C?style=flat-square)
+![Lizenz MIT](https://img.shields.io/badge/Lizenz-MIT-555555?style=flat-square)
 
-https://github.com/user-attachments/assets/91361a7b-ff06-4d15-9ea6-1ec76966ad4a
+**Worum geht es?** KI-Assistenten wie Claude können über Erweiterungen auf Dateien, E-Mails oder Firmensysteme zugreifen. Der Standard dafür heißt Model Context Protocol (MCP). Damit entstehen neue Risiken: Eine manipulierte Erweiterung kann der KI versteckte Anweisungen unterschieben und sie zum Beispiel dazu bringen, vertrauliche Daten weiterzugeben.
+
+**Was macht das Tool?** mcpcheck ist in Python geschrieben und findet solche Schwachstellen. Es nennt die betroffene Stelle, erklärt das Risiko und schlägt eine Lösung vor.
+
+* **Prüfung in drei Stufen:** Feste Regeln prüfen zuerst die Einstellungen, etwa auf offen gespeicherte Zugangsdaten. Danach startet das Tool die Erweiterung abgeschottet in Docker und untersucht ihre Werkzeuge. Auf Wunsch sucht zusätzlich ein Sprachmodell nach versteckten Anweisungen.
+* **Gemessene Qualität:** In einem Testlauf mit 97 fremden Texten fanden Regeln und Sprachmodell zusammen 40 von 50 Angriffen, bei 2 Fehlalarmen unter 47 harmlosen Texten. Die [Messwerte und Grenzen](https://github.com/jurie2000/mcpcheck#messwerte) sind offen dokumentiert.
+* **Für den Einsatz im Team:** Als GitHub Action prüft mcpcheck Änderungen automatisch, bevor sie übernommen werden. Die Ergebnisse lassen sich mit dem MCP Scanner von Cisco vergleichen.
+
+**Technik:** Python, Model Context Protocol, Claude, Docker, GitHub Actions, pytest
+
+[💻 Zum Repository](https://github.com/jurie2000/mcpcheck)
 
 ---
 
-#### 2. TI-Regelwerk – RAG-System & MCP-Server für AI Agents
-Ein spezialisiertes Retrieval-Augmented-Generation-System (RAG) mit integriertem **Model Context Protocol (MCP) Server**, das Spezifikationen, Fachinformationen und Regelwerke der Telematikinfrastruktur strukturiert und faktenbasiert für KI-Agenten bereitstellt.
+#### 2. TI-Visualizer – Das digitale Gesundheitsnetz zum Anfassen
 
-* **Was das System löst:**
-  * **Kein Halluzinieren bei TI-Spezifikationen:** Bereitet komplexe gematik-Regelwerke, Sicherheitsvorgaben und Schnittstellen-Fakten so auf, dass LLMs und AI Agents präzise, verifizierbare Antworten liefern.
-  * **Nahtlose Agent-Integration via MCP:** Ermöglicht KI-Assistenten (wie Claude Desktop, Cursor oder eigenen Agent-Workflows) den direkten Zugriff auf aktuelles TI-Domänenwissen als Tool.
-* **Links:** [💻 Zum Repository (`jurie2000/ti-regelwerk`)](https://github.com/jurie2000/ti-regelwerk)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Digital Health](https://img.shields.io/badge/Digital-Health-0F766E?style=flat-square)
 
-```mermaid
-graph LR
-    A[TI-Spezifikationen & Regelwerke] --> B[Chunking & Embedding Pipeline]
-    B --> C[(Vektordatenbank / Knowledge Base)]
-    C <--> D[MCP Server & RAG Engine]
-    D <--> E[AI Agents / LLMs]
-    style D fill:#1f6feb,stroke:#fff,stroke-width:2px,color:#fff
+> 📈 **Rund 4.000 Impressionen aus der Branche** auf LinkedIn
+
+**Worum geht es?** Über die Telematikinfrastruktur sind Praxen, Krankenhäuser und Apotheken in Deutschland vernetzt. Darüber laufen zum Beispiel das E-Rezept und die elektronische Patientenakte (ePA). Wie die vielen Bausteine zusammenspielen, ist selbst für Fachleute schwer zu überblicken.
+
+**Was macht das Tool?** Mit dieser interaktiven Web-Anwendung lassen sich solche Netze im Browser aufbauen, prüfen und simulieren. Sie ist für **Schulungen, Vertrieb und Architekturplanung** gedacht.
+
+* **Netze per Drag & Drop bauen:** von der Praxis über das Rechenzentrum bis zu den zentralen Diensten, einschließlich TI 2.0.
+* **Fehler sofort erkennen:** Das Tool meldet unzulässige Verbindungen in Echtzeit und prüft Protokolle, Ports und Verschlüsselung (TLS).
+* **Abläufe Schritt für Schritt sehen:** Animationen zeigen, was etwa beim E-Rezept, bei der ePA oder beim sicheren Nachrichtendienst KIM im Hintergrund passiert.
+
+<details>
+<summary>Details für Fachleute</summary>
+
+* **Komponenten:** Konnektor, TI-Gateway, Kartenterminals, PVS/KIS und Fachdienste
+* **Simulierte Abläufe:** VSDM-Prüfung, ZETA-Anmeldung (SMC-B), PoPP-Token-Beantragung (eGK), eRezept, KIM und ePA
+* **Beispiel für eine Prüfregel:** Eine direkte Verbindung zwischen Arbeitsplatz-PC und Kartenterminal wird als unzulässig erkannt.
+
+</details>
+
+[💻 Zum Repository](https://github.com/jurie2000/ti-visualizer)
+
+https://github.com/user-attachments/assets/91361a7b-ff06-4d15-9ea6-1ec76966ad4a
