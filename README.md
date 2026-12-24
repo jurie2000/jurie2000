@@ -45,7 +45,7 @@ Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar m
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Digital Health](https://img.shields.io/badge/Digital-Health-0F766E?style=flat-square)
 
-> 📈 **Rund 4.000 Impressionen aus der Branche:** [zum LinkedIn-Beitrag](https://www.linkedin.com/feed/update/urn:li:activity:7525810978425323520/)
+> 📈 **Rund 4.000 Impressionen aus der Branche:** [zum LinkedIn-Beitrag](https://lnkd.in/p/eSfc_-vV)
 >
 > ▶️ **Direkt ausprobieren:** [TI-Visualizer im Browser öffnen](https://jurie2000.github.io/ti-visualizer/)
 
