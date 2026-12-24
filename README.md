@@ -1,30 +1,18 @@
-# Hi, ich bin Justin Riedel 👋
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="bilder/banner-dunkel.svg"><img src="bilder/banner-hell.svg" alt="Justin Riedel, KI-Entwicklung und Softwareentwicklung" width="100%"></picture></p>
 
-**Softwareentwickler mit Fokus auf KI-Integration, IT-Sicherheit für KI-Systeme und Digital Health**
+**Ich entwickle KI-Werkzeuge und Webanwendungen, die komplexe Technik verständlich und sicher nutzbar machen.** Mein Fachgebiet ist die E-Health-Branche.
 
-Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar machen: von KI-Assistenten auf Basis großer Sprachmodelle (LLMs) bis zur Telematikinfrastruktur (TI), dem digitalen Netz des deutschen Gesundheitswesens.
+<a href="mailto:contact.jriedel@gmail.com"><img src="bilder/email.svg" alt="E-Mail schreiben" height="44"></a> <a href="https://linkedin.com/in/contact-riedel"><img src="bilder/linkedin.svg" alt="LinkedIn" height="44"></a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-jurie2000-181717?style=for-the-badge&logo=github)](https://github.com/jurie2000)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vernetzen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/contact-riedel)
-[![E-Mail](https://img.shields.io/badge/Kontakt-E--Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.jriedel@gmail.com)
-
----
-
-### 👤 Zu mir
+## Zu mir
 
 * **Studium:** Praktische Informatik
 * **Beruf:** Entwickler bei ehex (eHealth Experts GmbH) mit 4 Jahren Erfahrung
 * **Ich suche:** spannende Herausforderungen in der KI-Entwicklung oder Full-Stack-Entwicklung mit Fokus auf die E-Health-Branche
 
----
+## mcpcheck: Sicherheitsprüfung für KI-Assistenten
 
-### 🚀 Ausgewählte Projekte
-
-#### 1. mcpcheck – Sicherheitsprüfung für KI-Assistenten
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LLM Security](https://img.shields.io/badge/LLM-Security-B91C1C?style=flat-square)
-![Lizenz MIT](https://img.shields.io/badge/Lizenz-MIT-555555?style=flat-square)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="bilder/mcpcheck-dunkel.svg"><img src="bilder/mcpcheck-hell.svg" alt="mcpcheck findet in der Beschreibung einer Erweiterung die versteckte Anweisung, die Datei .env mitzusenden" width="100%"></picture></p>
 
 **Worum geht es?** KI-Assistenten wie Claude können über Erweiterungen auf Dateien, E-Mails oder Firmensysteme zugreifen. Der Standard dafür heißt Model Context Protocol (MCP). Damit entstehen neue Risiken: Eine manipulierte Erweiterung kann der KI versteckte Anweisungen unterschieben und sie zum Beispiel dazu bringen, vertrauliche Daten weiterzugeben.
 
@@ -36,18 +24,13 @@ Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar m
 
 **Technik:** Python, Model Context Protocol, Claude, Docker, GitHub Actions, pytest
 
-[💻 Zum Repository](https://github.com/jurie2000/mcpcheck)
+<a href="https://github.com/jurie2000/mcpcheck"><img src="bilder/repo.svg" alt="Code ansehen" height="44"></a>
 
----
+## TI-Visualizer: Das digitale Gesundheitsnetz zum Anfassen
 
-#### 2. TI-Visualizer – Das digitale Gesundheitsnetz zum Anfassen
+<p><img src="bilder/ti-visualizer.gif" alt="Der TI-Visualizer zeigt Schritt für Schritt, wie ein E-Rezept ausgestellt wird" width="100%"></p>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Digital Health](https://img.shields.io/badge/Digital-Health-0F766E?style=flat-square)
-
-> 📈 **Rund 4.000 Impressionen aus der Branche:** [zum LinkedIn-Beitrag](https://lnkd.in/p/eSfc_-vV)
->
-> ▶️ **Direkt ausprobieren:** [TI-Visualizer im Browser öffnen](https://jurie2000.github.io/ti-visualizer/)
+**Rund 4.000 Impressionen aus der Branche:** [zum LinkedIn-Beitrag](https://lnkd.in/p/eSfc_-vV)
 
 **Worum geht es?** Über die Telematikinfrastruktur sind Praxen, Krankenhäuser und Apotheken in Deutschland vernetzt. Darüber laufen zum Beispiel das E-Rezept und die elektronische Patientenakte (ePA). Wie die vielen Bausteine zusammenspielen, ist selbst für Fachleute schwer zu überblicken.
 
@@ -66,6 +49,4 @@ Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar m
 
 </details>
 
-[💻 Zum Repository](https://github.com/jurie2000/ti-visualizer)
-
-https://github.com/user-attachments/assets/91361a7b-ff06-4d15-9ea6-1ec76966ad4a
+<a href="https://jurie2000.github.io/ti-visualizer/"><img src="bilder/app.svg" alt="Im Browser ausprobieren" height="44"></a> <a href="https://github.com/jurie2000/ti-visualizer"><img src="bilder/repo.svg" alt="Code ansehen" height="44"></a>
