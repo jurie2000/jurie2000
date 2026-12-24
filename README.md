@@ -10,6 +10,14 @@ Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar m
 
 ---
 
+### 👤 Zu mir
+
+* **Studium:** Praktische Informatik
+* **Beruf:** Entwickler bei ehex (eHealth Experts GmbH) mit 4 Jahren Erfahrung
+* **Ich suche:** spannende Herausforderungen in der KI-Entwicklung oder Full-Stack-Entwicklung mit Fokus auf die E-Health-Branche
+
+---
+
 ### 🚀 Ausgewählte Projekte
 
 #### 1. mcpcheck – Sicherheitsprüfung für KI-Assistenten
@@ -22,9 +30,9 @@ Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar m
 
 **Was macht das Tool?** mcpcheck ist in Python geschrieben und findet solche Schwachstellen. Es nennt die betroffene Stelle, erklärt das Risiko und schlägt eine Lösung vor.
 
-* **Prüfung in drei Stufen:** Feste Regeln prüfen zuerst die Einstellungen, etwa auf offen gespeicherte Zugangsdaten. Danach startet das Tool die Erweiterung abgeschottet in Docker und untersucht ihre Werkzeuge. Auf Wunsch sucht zusätzlich ein Sprachmodell nach versteckten Anweisungen.
-* **Gemessene Qualität:** In einem Testlauf mit 97 fremden Texten fanden Regeln und Sprachmodell zusammen 40 von 50 Angriffen, bei 2 Fehlalarmen unter 47 harmlosen Texten. Die [Messwerte und Grenzen](https://github.com/jurie2000/mcpcheck#messwerte) sind offen dokumentiert.
-* **Für den Einsatz im Team:** Als GitHub Action prüft mcpcheck Änderungen automatisch, bevor sie übernommen werden. Die Ergebnisse lassen sich mit dem MCP Scanner von Cisco vergleichen.
+* **Prüfung in drei Stufen:** Feste Regeln prüfen zuerst die Einstellungen, etwa auf offen gespeicherte Zugangsdaten. Nur auf ausdrücklichen Befehl startet das Tool eine Erweiterung, abgeschottet in Docker, und untersucht ihre Werkzeuge. Auf Wunsch sucht zusätzlich ein Sprachmodell nach versteckten Anweisungen.
+* **Gemessene Qualität:** Das Sprachmodell hebt die Trefferquote von 48 % auf 80 %, bei 2 Fehlalarmen unter 47 harmlosen Texten. Gemessen in einem Testlauf mit 97 fremden Texten, 50 davon Angriffe. Die [Messwerte und Grenzen](https://github.com/jurie2000/mcpcheck#messwerte) sind offen dokumentiert.
+* **Für den Einsatz im Team:** Als GitHub Action prüft mcpcheck geänderte Einstellungen automatisch, bevor sie übernommen werden. Dabei wird keine Erweiterung gestartet. Die Ergebnisse lassen sich mit dem MCP Scanner von Cisco vergleichen.
 
 **Technik:** Python, Model Context Protocol, Claude, Docker, GitHub Actions, pytest
 
@@ -37,7 +45,9 @@ Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar m
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Digital Health](https://img.shields.io/badge/Digital-Health-0F766E?style=flat-square)
 
-> 📈 **Rund 4.000 Impressionen aus der Branche** auf LinkedIn
+> 📈 **Rund 4.000 Impressionen aus der Branche:** [zum LinkedIn-Beitrag](https://www.linkedin.com/feed/update/urn:li:activity:7525810978425323520/)
+>
+> ▶️ **Direkt ausprobieren:** [TI-Visualizer im Browser öffnen](https://jurie2000.github.io/ti-visualizer/)
 
 **Worum geht es?** Über die Telematikinfrastruktur sind Praxen, Krankenhäuser und Apotheken in Deutschland vernetzt. Darüber laufen zum Beispiel das E-Rezept und die elektronische Patientenakte (ePA). Wie die vielen Bausteine zusammenspielen, ist selbst für Fachleute schwer zu überblicken.
 
