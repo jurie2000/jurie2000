@@ -6,7 +6,7 @@ Ich entwickle Werkzeuge, die komplexe Technik verständlich und sicher nutzbar m
 
 [![GitHub](https://img.shields.io/badge/GitHub-jurie2000-181717?style=for-the-badge&logo=github)](https://github.com/jurie2000)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vernetzen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/contact-riedel)
-[![E-Mail](https://img.shields.io/badge/Kontakt-E--Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](contact.jriedel@gmail.de)
+[![E-Mail](https://img.shields.io/badge/Kontakt-E--Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.jriedel@gmail.com)
 
 ---
 
