@@ -51,7 +51,9 @@
 * **Android, Mac und Windows:** Die App in Chrome oder Edge öffnen und auf der Startseite „Installieren“ wählen.
 * **Ohne Browser:** Installer für Mac und Windows stehen unter [Releases](https://github.com/jurie2000/ti-visualizer/releases).
 
-<p><img src="bilder/ti-visualizer-handy.png" alt="Der TI-Visualizer auf dem Handy: Aktionen eines Geräts, laufende Simulation und Klinikum in 3D" width="100%"></p>
+<p><img src="bilder/ti-visualizer-ipad-szenario.png" alt="Der TI-Visualizer auf dem iPad: Szenario Notaufnahme in 3D, darunter die Schritte beim Lesen der Notfalldaten" width="100%"></p>
+
+<p><img src="bilder/ti-visualizer-ipad-touch.png" alt="Der TI-Visualizer auf dem iPad: Plan einer Arztpraxis, rechts die Aktionen des angetippten Arbeitsplatz-PCs" width="100%"></p>
 
 </details>
 
