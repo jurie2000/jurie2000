@@ -39,6 +39,21 @@
 * **Netze per Drag & Drop bauen:** von der Praxis über das Rechenzentrum bis zu den zentralen Diensten, einschließlich TI 2.0.
 * **Fehler sofort erkennen:** Das Tool meldet unzulässige Verbindungen in Echtzeit und prüft Protokolle, Ports und Verschlüsselung (TLS).
 * **Abläufe Schritt für Schritt sehen:** Animationen zeigen, was etwa beim E-Rezept, bei der ePA oder beim sicheren Nachrichtendienst KIM im Hintergrund passiert.
+* **Szenarien in 3D erzählen:** Mehrere Abläufe werden zu einer Geschichte, etwa vom Rettungswagen über die Notaufnahme bis zum Arztbrief.
+* **Auf Tablet und Handy nutzen:** Die App lässt sich per Touch bedienen, installieren und dann auch ohne Internet öffnen.
+
+<p><img src="bilder/ti-visualizer-szenario.gif" alt="Szenario Notaufnahme in 3D: Der Rettungswagen bringt einen Patienten ins Klinikum, danach liest die Notaufnahme seine Notfalldaten" width="100%"></p>
+
+<details>
+<summary>Als App installieren</summary>
+
+* **iPhone und iPad:** Die [App](https://jurie2000.github.io/ti-visualizer/) in Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen.
+* **Android, Mac und Windows:** Die App in Chrome oder Edge öffnen und auf der Startseite „Installieren“ wählen.
+* **Ohne Browser:** Installer für Mac und Windows stehen unter [Releases](https://github.com/jurie2000/ti-visualizer/releases).
+
+<p><img src="bilder/ti-visualizer-handy.png" alt="Der TI-Visualizer auf dem Handy: Aktionen eines Geräts, laufende Simulation und Klinikum in 3D" width="100%"></p>
+
+</details>
 
 <details>
 <summary>Details für Fachleute</summary>
